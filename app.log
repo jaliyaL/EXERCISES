@@ -1,0 +1,3 @@
+Logger type: File Logger, Message: this is file logger
+Logger type: File Logger, Message: This is a multi-logger message
+Logger type: File Logger, Message: 
